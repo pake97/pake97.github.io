@@ -37,6 +37,8 @@ interests:
 
 news:
   - date: "2026"
+    text: '<span class="ap-tag">BDA&nbsp;2026</span> 🏆 <strong>Best Paper Award</strong> at BDA 2026 (Dijon) for <em>User-Centric Property Graph Repairs</em>.'
+  - date: "2026"
     text: '<span class="ap-tag">SIGMOD&nbsp;2027</span> Paper accepted (to appear): <em>Budgeted Interactive Property Graph Repair with Graph Neural Networks</em>.'
   - date: "Jan 2026"
     text: 'Started a 6-month research visit at the <strong>University of British Columbia</strong> (Vancouver), hosted by Prof. Laks V. S. Lakshmanan.'

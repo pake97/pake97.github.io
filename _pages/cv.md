@@ -46,6 +46,10 @@ Industry experience
   * Led development of an AI-powered platform connecting professionals with clients using semantic search and vector databases
   * Stack: Next.js · Vector Databases · AWS · Semantic Search · Retrieval-Augmented Generation
 
+Awards
+======
+* **Best Paper Award**, BDA 2026 (Dijon, France) — *User-Centric Property Graph Repairs*
+
 Publications
 ======
   <ul>{% for post in site.publications reversed %}

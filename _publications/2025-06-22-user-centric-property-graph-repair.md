@@ -12,6 +12,8 @@ paperurl: 'https://doi.org/10.1145/3709735'
 citation: "A. Pachera, A. Bonifati, A. Mauri. User-Centric Property Graph Repairs. Proceedings of the ACM on Management of Data (PACMMOD), 2025. DOI: 10.1145/3709735"
 ---
 
+🏆 **Best Paper Award** at BDA 2026 (Dijon, France).
+
 Property graphs are unifying abstractions for encoding, inspecting, and updating interconnected data, but they often contain inconsistencies that require domain knowledge to fix. We propose an **interactive, user-centric approach** to repair property graphs under denial constraints, comprising:
 
 - a query-based inconsistency **detection** mechanism,
