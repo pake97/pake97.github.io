@@ -12,7 +12,7 @@ title                    : "Amedeo Pachera"
 title_separator          : "-"
 name                     : &name "Amedeo Pachera"
 description              : &description "Amedeo Pachera — PhD Candidate in Computer Science at Université Claude Bernard Lyon 1 (LIRIS). Research on Graph Machine Learning, Human-AI collaboration, and data management."
-url                      : https://pake97.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
+url                      : https://amedeopachera.com # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "pake97/pake97.github.io"
 
