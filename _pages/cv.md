@@ -73,6 +73,7 @@ Professional activities
 * ACM SIGMOD Availability & Reproducibility Initiative (ARI), 2024–2025
 * Web Chair, International Conference on Web Engineering (ICWE) 2026
 * Co-organizer, CODATA Workshop on Computational Data Intelligence and AI Design, 2026
+* Co-organizer, CHI 2027 Workshop "Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work" ([codata.design](https://codata.design))
 * Reviewer, IEEE Transactions on Knowledge and Data Engineering (TKDE)
 * Program Committee Member, EmpatiCH Workshop
 

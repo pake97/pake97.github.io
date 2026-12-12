@@ -36,8 +36,12 @@ interests:
   - "LLMs & RAG"
 
 news:
+  - date: "Dec 2026"
+    text: '<span class="ap-tag">CHI&nbsp;2027</span> Our workshop <em>Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work</em> was accepted at CHI 2027 — see <a href="https://codata.design">codata.design</a>.'
   - date: "Nov 2026"
     text: '🎓 Received my <strong>PhD in Computer Science</strong> on 26 November 2026.'
+  - date: "2026"
+    text: '<span class="ap-tag">CIKM&nbsp;2026</span> <em>Path-Aware GQL Triggers for Property Graphs</em> published at CIKM 2026.'
   - date: "2026"
     text: '<span class="ap-tag">BDA&nbsp;2026</span> 🏆 <strong>Best Paper Award</strong> at BDA 2026 (Dijon) for <em>User-Centric Property Graph Repairs</em>.'
   - date: "2026"
